@@ -6,7 +6,7 @@ from src.api_vacancies import ApiVacancy
 class HeadHunterAPI(ApiVacancy):
     """Класс для работы с API HeadHunter (api.hh.ru)"""
 
-    def __init__(self):
+    def __init__(self) -> None:
         """Инициализация класса HeadHunterAPI"""
         self.__headers = {"User-Agent": "HH-User-Agent"}
         self.__params = {"text": "", "page": 0, "per_page": 10, "area": 113}
@@ -49,7 +49,7 @@ class HeadHunterAPI(ApiVacancy):
                 {
                     "vacancy_id": item.get("id"),
                     "employer_id": item.get("employer").get("id"),
-                    "name": item.get("name"),
+                    "vacancy_name": item.get("name"),
                     "salary": (
                         item.get("salary").get("from")
                         if item.get("salary") and item.get("salary").get("from")
@@ -62,6 +62,7 @@ class HeadHunterAPI(ApiVacancy):
 
 
 if __name__ == "__main__":
+    # Проверка работоспособности методов класса HeadHunterAPI
     hh_api = HeadHunterAPI()
 
     company = "Автореал"

@@ -1,7 +1,7 @@
 [project]
 name = "vacancies-db"
 version = "0.1.0"
-description = "Поиск вакансий по разлчным компаниям с сохранением их БД"
+description = "Поиск вакансий по разлчным компаниям с сохранением их БД и работа с БД"
 authors = [
     {name = "Александр Гончаров",email = "potta4edu@gmail.com"}
 ]
